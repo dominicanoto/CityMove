@@ -1,0 +1,27 @@
+{
+  "routes": [],
+  "removedDuplicates": 65,
+  "sheetSelected": [
+    "7",
+    "18",
+    "45"
+  ],
+  "withTimes": {
+    "bus": {
+      "routes": 72,
+      "stops": 3090,
+      "timed": 758
+    },
+    "tram": {
+      "routes": 12,
+      "stops": 1057,
+      "timed": 241
+    },
+    "trolleybus": {
+      "routes": 29,
+      "stops": 2247,
+      "timed": 937
+    }
+  },
+  "notes": "Published times only; missing times remain empty."
+}

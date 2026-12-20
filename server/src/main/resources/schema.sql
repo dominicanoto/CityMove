@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS transit_routes (
+ id BIGINT PRIMARY KEY, type VARCHAR(20) NOT NULL, number VARCHAR(30) NOT NULL,
+ name TEXT NOT NULL, stops_json TEXT NOT NULL
+);

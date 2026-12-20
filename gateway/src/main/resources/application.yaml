@@ -1,0 +1,19 @@
+server:
+  port: ${SERVER_PORT:8443}
+  ssl:
+    enabled: true
+    key-store: ${CITYMOVE_TLS_KEYSTORE}
+    key-store-password: ${CITYMOVE_TLS_PASSWORD:citymove-local-dev}
+    key-store-type: PKCS12
+    key-alias: citymove
+spring:
+  cloud:
+    gateway:
+      mvc:
+        routes:
+          - id: citymove
+            uri: ${BACKEND_URL:http://localhost:8081}
+            predicates:
+              - Path=/api/**
+            filters:
+              - StripPrefix=0

@@ -1,0 +1,17 @@
+{
+  "source": "https://data.kyivcity.gov.ua/dataset/rozklad-rukhu-miskoho-elektrychnoho-ta-avtomobilnoho-transportu-dep-transport",
+  "feed": {
+    "feed_publisher_name": "Комунальне підприємство \"Київпастранс\"",
+    "feed_publisher_url": "https://kpt.kyiv.ua/",
+    "feed_lang": "uk",
+    "feed_version": "20261220",
+    "feed_contact_email": "",
+    "feed_start_date": "20261220",
+    "feed_end_date": "20261231"
+  },
+  "routes": 211,
+  "routesWithStops": 195,
+  "patterns": 754,
+  "trips": 27983,
+  "stopTimes": 118859
+}

@@ -1,0 +1,1633 @@
+{
+ "objectIdFieldName": "objectid",
+ "globalIdFieldName": "globalid_1",
+ "fields": [
+  {
+   "name": "objectid",
+   "alias": "OBJECTID",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "name": "code1",
+   "alias": "Код станції",
+   "type": "esriFieldTypeString",
+   "length": 10
+  },
+  {
+   "name": "name",
+   "alias": "Назва станції",
+   "type": "esriFieldTypeString",
+   "length": 254
+  },
+  {
+   "name": "globalid",
+   "alias": "globalid станції",
+   "type": "esriFieldTypeString",
+   "length": 38
+  },
+  {
+   "name": "line",
+   "alias": "Лінія",
+   "type": "esriFieldTypeString",
+   "length": 254
+  },
+  {
+   "name": "napryamok",
+   "alias": "Напрямок маршруту",
+   "type": "esriFieldTypeString",
+   "length": 50
+  },
+  {
+   "name": "first_trn1",
+   "alias": "Перший поїзд, відправлення. v1",
+   "type": "esriFieldTypeString",
+   "length": 10
+  },
+  {
+   "name": "first_trn2",
+   "alias": "Перший поїзд, відправлення. v2",
+   "type": "esriFieldTypeString",
+   "length": 10
+  },
+  {
+   "name": "last_trn1",
+   "alias": "Останній поїзд, відправлення. v1",
+   "type": "esriFieldTypeString",
+   "length": 10
+  },
+  {
+   "name": "last_trn2",
+   "alias": "Останній поїзд, відправлення. v2",
+   "type": "esriFieldTypeString",
+   "length": 10
+  },
+  {
+   "name": "globalid_1",
+   "alias": "globalid_1",
+   "type": "esriFieldTypeGlobalID",
+   "length": 38
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "objectid": 55,
+    "code1": "mb03_212",
+    "name": "Оболонь",
+    "globalid": "{49343200-4a54-48b4-bdda-6d38da698e7d}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:00",
+    "first_trn2": "06:00:30",
+    "last_trn1": "00:02",
+    "last_trn2": "00:02:05",
+    "globalid_1": "{923B740A-84A7-485E-A6A3-43AFF3FF5B47}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 27,
+    "code1": "mg09_319",
+    "name": "Видубичі",
+    "globalid": "{d97f8e9f-d7f7-4b38-80d1-aa67fc0fcc38}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:00",
+    "first_trn2": "06:00:30",
+    "last_trn1": "23:52",
+    "last_trn2": "23:52:15",
+    "globalid_1": "{4241C293-77A7-4D42-8B5D-07EDA4E56807}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 23,
+    "code1": "mg05_315",
+    "name": "Палац спорту",
+    "globalid": "{bdbd274b-d2c4-4e71-89fb-b5d7766dff8c}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:51",
+    "first_trn2": "05:51:20",
+    "last_trn1": "23:43",
+    "last_trn2": "23:43:30",
+    "globalid_1": "{47347487-7EFF-426D-94F8-EF7E415AABD6}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 56,
+    "code1": "mb04_213",
+    "name": "Почайна",
+    "globalid": "{b15b1b17-c633-4c31-9e32-3977ac619946}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:57",
+    "first_trn2": "05:57:55",
+    "last_trn1": "23:59",
+    "last_trn2": "23:59:50",
+    "globalid_1": "{D1474971-82D4-43A6-80CB-E1BB628ADA27}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 91,
+    "code1": "mr05_114",
+    "name": "Берестейська",
+    "globalid": "{3b9c034f-441f-411a-be69-4dd2f3e85acd}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:06",
+    "first_trn2": "06:06:15",
+    "last_trn1": "23:59",
+    "last_trn2": "23:59:45",
+    "globalid_1": "{BC8FED71-D0F8-492E-AA99-F5C723C8D19A}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 58,
+    "code1": "mb06_215",
+    "name": "Контрактова площа",
+    "globalid": "{0ec8f6ca-1f83-4d77-9fe1-9990f6fa9565}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:51",
+    "first_trn2": "05:51:50",
+    "last_trn1": "23:54",
+    "last_trn2": "23:54:10",
+    "globalid_1": "{56CACF15-4E70-47DC-BF56-8617B60AC485}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 8,
+    "code1": "mb08_217",
+    "name": "Майдан Незалежності",
+    "globalid": "{0d6587f3-9c3f-4d24-8c5f-14d30689c099}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:46",
+    "first_trn2": "05:46:45",
+    "last_trn1": "23:45",
+    "last_trn2": "23:45:50",
+    "globalid_1": "{243F4479-37B3-4EB3-9EB4-CAA8589D4A37}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 87,
+    "code1": "mr01_110",
+    "name": "Академмістечко",
+    "globalid": "{dc971f06-65e7-493d-adaa-8cb423106531}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": null,
+    "first_trn2": null,
+    "last_trn1": null,
+    "last_trn2": null,
+    "globalid_1": "{3C606632-BBFB-4F7C-9B99-CCF03BCD5904}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 74,
+    "code1": "mg04_314",
+    "name": "Золоті Ворота",
+    "globalid": "{6c243faf-8a61-4102-8e1f-4b292a49142a}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:00",
+    "first_trn2": "06:00:30",
+    "last_trn1": "23:56",
+    "last_trn2": "23:56:05",
+    "globalid_1": "{E7A8D7D4-6E13-4352-AA5F-E16816D8BA5B}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 54,
+    "code1": "mb02_211",
+    "name": "Мінська",
+    "globalid": "{3dda7595-ff10-4eb9-a698-7b2b07c457ae}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:02",
+    "first_trn2": "06:02:25",
+    "last_trn1": "00:03",
+    "last_trn2": "00:03:55",
+    "globalid_1": "{7AEEFD73-7D75-4333-9466-54978C5EA7AA}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 29,
+    "code1": "mg11_322",
+    "name": "Осокорки",
+    "globalid": "{dbc2817a-1957-4f4e-a749-2a1813853d07}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:07",
+    "first_trn2": "06:07:15",
+    "last_trn1": "23:58",
+    "last_trn2": "23:58:45",
+    "globalid_1": "{34946840-A05C-4ABC-A6C4-02D5435EF344}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 71,
+    "code1": "mg01_310",
+    "name": "Сирець",
+    "globalid": "{9233b80a-b40c-467c-b693-766b41fefb51}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": null,
+    "first_trn2": null,
+    "last_trn1": null,
+    "last_trn2": null,
+    "globalid_1": "{98986647-A522-4CA8-A061-F332A9E357E1}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 68,
+    "code1": "mb16_225",
+    "name": "Виставковий центр",
+    "globalid": "{95410970-a9c3-49a9-a872-9df9ab5e0839}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:01",
+    "first_trn2": "06:01:30",
+    "last_trn1": "23:33",
+    "last_trn2": "23:33:55",
+    "globalid_1": "{E5F7D7B9-21FB-455F-8165-F9E3D83E6746}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 4,
+    "code1": "mb04_213",
+    "name": "Почайна",
+    "globalid": "{b15b1b17-c633-4c31-9e32-3977ac619946}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:37",
+    "first_trn2": "05:37:05",
+    "last_trn1": "23:36",
+    "last_trn2": "23:36:45",
+    "globalid_1": "{AB8F9790-0153-4607-BF82-EABA9D3C7363}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 34,
+    "code1": "mg16_327",
+    "name": "Червоний хутір",
+    "globalid": "{16048cd2-361b-48f3-a3b5-2c08de8810a2}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": null,
+    "first_trn2": null,
+    "last_trn1": null,
+    "last_trn2": null,
+    "globalid_1": "{C46B21FF-9A77-4005-A345-BD95AC6101DD}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 51,
+    "code1": "mr17_126",
+    "name": "Чернігівська",
+    "globalid": "{47210b25-ef89-4d93-b7c9-5586a20e91bf}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:53",
+    "first_trn2": "05:53:25",
+    "last_trn1": "00:06",
+    "last_trn2": "00:06:35",
+    "globalid_1": "{48B7AFD5-4C2D-47EA-A22F-4A5FC3EEA47C}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 96,
+    "code1": "mr10_119",
+    "name": "Театральна",
+    "globalid": "{3bfbcac5-3dc7-4712-a556-2e8f4155d415}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:54",
+    "first_trn2": "05:54:00",
+    "last_trn1": "23:48",
+    "last_trn2": "23:48:10",
+    "globalid_1": "{9324D621-6619-46B2-ADD5-9B0922A74467}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 80,
+    "code1": "mg10_321",
+    "name": "Славутич",
+    "globalid": "{bd37e469-380b-4853-a0e7-7e6c018f12c3}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:44",
+    "first_trn2": "05:44:05",
+    "last_trn1": "23:40",
+    "last_trn2": "23:40:25",
+    "globalid_1": "{1B8A2D78-8A1C-4D4A-AAF7-74573C478278}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 70,
+    "code1": "mb18_227",
+    "name": "Теремки",
+    "globalid": "{f0005dd0-8e02-4523-a495-d29e7e56ae8e}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:57",
+    "first_trn2": "05:57:30",
+    "last_trn1": "23:30",
+    "last_trn2": "23:30:00",
+    "globalid_1": "{47B5696A-60A5-4B60-A942-6D743CF9F32A}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 52,
+    "code1": "mr18_127",
+    "name": "Лісова",
+    "globalid": "{48c6ff70-a456-4f16-8bb3-32ed54438970}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": null,
+    "first_trn2": null,
+    "last_trn1": null,
+    "last_trn2": null,
+    "globalid_1": "{0EF6913E-E502-4E5A-8DE4-AFF705ACFFB9}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 83,
+    "code1": "mg13_324",
+    "name": "Харківська",
+    "globalid": "{ec490b67-b709-4071-8935-19311ffb5896}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:35",
+    "first_trn2": "05:35:55",
+    "last_trn1": "23:32",
+    "last_trn2": "23:32:40",
+    "globalid_1": "{7C0EF392-2182-4B6C-8435-80502D7CC63A}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 67,
+    "code1": "mb15_224",
+    "name": "Васильківська",
+    "globalid": "{5fd2a74d-7ef6-4d9f-881c-64c5e9f3f377}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:58",
+    "first_trn2": "05:58:00",
+    "last_trn1": "23:37",
+    "last_trn2": "23:37:15",
+    "globalid_1": "{E68ECABF-42E9-4F8F-AD1D-0D0C96AA4072}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 63,
+    "code1": "mb11_220",
+    "name": "Палац «Україна»",
+    "globalid": "{82e72f9c-d253-4709-8b61-2783dd567bb9}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:41",
+    "first_trn2": "05:41:35",
+    "last_trn1": "23:44",
+    "last_trn2": "23:44:50",
+    "globalid_1": "{AD2D6ADA-8D0B-4C8A-8CDD-5FD72FFEA572}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 90,
+    "code1": "mr04_113",
+    "name": "Нивки",
+    "globalid": "{ae2b319a-be30-4eb0-afd2-635312e9a264}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:08",
+    "first_trn2": "06:08:10",
+    "last_trn1": "00:01",
+    "last_trn2": "00:01:35",
+    "globalid_1": "{5954706E-AB56-4D0E-91F6-187B66DD0C01}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 10,
+    "code1": "mb10_219",
+    "name": "Олімпійська",
+    "globalid": "{e4ca329c-019b-4042-90c3-c1924ac237c9}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:50",
+    "first_trn2": "05:50:35",
+    "last_trn1": "23:49",
+    "last_trn2": "23:49:30",
+    "globalid_1": "{699A7992-51A2-41A2-AEE2-A988E3618794}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 35,
+    "code1": "mr01_110",
+    "name": "Академмістечко",
+    "globalid": "{dc971f06-65e7-493d-adaa-8cb423106531}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:51",
+    "first_trn2": "05:51:00",
+    "last_trn1": "23:30",
+    "last_trn2": "23:30:00",
+    "globalid_1": "{41C87BD2-C86F-4DA2-85E9-2FDA98012967}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 45,
+    "code1": "mr11_120",
+    "name": "Хрещатик",
+    "globalid": "{318177c9-7653-48d7-a6f6-a5a2ae32aea0}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:58",
+    "first_trn2": "05:58:15",
+    "last_trn1": "23:52",
+    "last_trn2": "23:52:05",
+    "globalid_1": "{7AF73089-1ABA-4607-BDA3-9C25940D6795}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 6,
+    "code1": "mb06_215",
+    "name": "Контрактова площа",
+    "globalid": "{0ec8f6ca-1f83-4d77-9fe1-9990f6fa9565}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:42",
+    "first_trn2": "05:42:20",
+    "last_trn1": "23:41",
+    "last_trn2": "23:41:45",
+    "globalid_1": "{86BB291D-F88D-4A07-831D-BC5F88263B07}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 86,
+    "code1": "mg16_327",
+    "name": "Червоний хутір",
+    "globalid": "{16048cd2-361b-48f3-a3b5-2c08de8810a2}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:57",
+    "first_trn2": "05:57:00",
+    "last_trn1": "23:25",
+    "last_trn2": "23:25:00",
+    "globalid_1": "{5AB5F45F-BC7D-407E-BAA4-E025C4DE5488}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 84,
+    "code1": "mg14_325",
+    "name": "Вирлиця",
+    "globalid": "{689d2828-851a-43bb-b5d1-3391850eb43a}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:33",
+    "first_trn2": "05:33:40",
+    "last_trn1": "23:30",
+    "last_trn2": "23:30:30",
+    "globalid_1": "{E3E70563-0CF2-4109-965F-B29E8356A73D}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 39,
+    "code1": "mr05_114",
+    "name": "Берестейська",
+    "globalid": "{3b9c034f-441f-411a-be69-4dd2f3e85acd}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:43",
+    "first_trn2": "05:43:50",
+    "last_trn1": "23:38",
+    "last_trn2": "23:38:30",
+    "globalid_1": "{26EFE1F2-372A-4FD9-8CAA-8F51B00A0499}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 92,
+    "code1": "mr06_115",
+    "name": "Шулявська",
+    "globalid": "{2ec76936-19ff-49af-a897-07b830dde005}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:03",
+    "first_trn2": "06:03:10",
+    "last_trn1": "23:56",
+    "last_trn2": "23:56:50",
+    "globalid_1": "{908ED8A9-B9FB-4E5A-A5B1-77772E30881C}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 101,
+    "code1": "mr15_124",
+    "name": "Лівобережна",
+    "globalid": "{935a5d71-4476-4bae-ad9e-c20c466aadd9}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:41",
+    "first_trn2": "05:41:50",
+    "last_trn1": "23:36",
+    "last_trn2": "23:36:40",
+    "globalid_1": "{3EC2AB1E-C8FF-4704-BA51-477E77FCF090}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 93,
+    "code1": "mr07_116",
+    "name": "Політехнічний інститут",
+    "globalid": "{f6d8fbff-a9f8-4c19-b289-4d4db7ff0000}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:01",
+    "first_trn2": "06:01:10",
+    "last_trn1": "23:54",
+    "last_trn2": "23:54:55",
+    "globalid_1": "{C1CCCBCF-F0D0-4376-9F04-53215E821058}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 89,
+    "code1": "mr03_112",
+    "name": "Святошин",
+    "globalid": "{0ea9d453-acaf-4fcf-acf5-26bbab1e7bbd}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:10",
+    "first_trn2": "06:10:10",
+    "last_trn1": "00:03",
+    "last_trn2": "00:03:25",
+    "globalid_1": "{4D5C84C6-ADCF-44BF-BD80-7374C78EC30B}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 69,
+    "code1": "mb17_226",
+    "name": "Іподром",
+    "globalid": "{2cd14ab2-b74c-4650-a597-a9c638059d25}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:59",
+    "first_trn2": "05:59:50",
+    "last_trn1": "23:32",
+    "last_trn2": "23:32:20",
+    "globalid_1": "{D320BE75-48D8-4096-BD38-28B5375756D0}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 36,
+    "code1": "mr02_111",
+    "name": "Житомирська",
+    "globalid": "{c3a1cb27-d237-486e-90a5-8e4353b6af87}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:53",
+    "first_trn2": "05:53:25",
+    "last_trn1": "23:32",
+    "last_trn2": "23:32:25",
+    "globalid_1": "{732C12CD-7BCF-4067-98F5-B02771C73D67}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 31,
+    "code1": "mg13_324",
+    "name": "Харківська",
+    "globalid": "{ec490b67-b709-4071-8935-19311ffb5896}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:14",
+    "first_trn2": "06:14:25",
+    "last_trn1": "00:05",
+    "last_trn2": "00:05:30",
+    "globalid_1": "{1E65E576-A459-4B18-A015-97EBC0432185}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 50,
+    "code1": "mr16_125",
+    "name": "Дарниця",
+    "globalid": "{a5d54315-66a5-4877-bf6d-9e7402839fc8}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:51",
+    "first_trn2": "05:51:00",
+    "last_trn1": "00:04",
+    "last_trn2": "00:04:10",
+    "globalid_1": "{49F53411-29A9-46F1-819F-F11FB2DA5608}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 102,
+    "code1": "mr16_125",
+    "name": "Дарниця",
+    "globalid": "{a5d54315-66a5-4877-bf6d-9e7402839fc8}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:39",
+    "first_trn2": "05:39:15",
+    "last_trn1": "23:34",
+    "last_trn2": "23:34:20",
+    "globalid_1": "{D1E821B5-3A3E-4E47-994F-AAEBA7A7BFC6}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 60,
+    "code1": "mb08_217",
+    "name": "Майдан Незалежності",
+    "globalid": "{0d6587f3-9c3f-4d24-8c5f-14d30689c099}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:47",
+    "first_trn2": "05:47:45",
+    "last_trn1": "23:50",
+    "last_trn2": "23:50:30",
+    "globalid_1": "{F1722FE5-9D89-47CC-9DFC-9CCF8213D564}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 97,
+    "code1": "mr11_120",
+    "name": "Хрещатик",
+    "globalid": "{318177c9-7653-48d7-a6f6-a5a2ae32aea0}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:52",
+    "first_trn2": "05:52:05",
+    "last_trn1": "23:46",
+    "last_trn2": "23:46:20",
+    "globalid_1": "{F4A16305-BEEC-41BE-9F24-D8CE6C77AFB9}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 14,
+    "code1": "mb14_223",
+    "name": "Голосіївська",
+    "globalid": "{cfb590bc-880d-477e-bb0a-d3d127203737}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:57",
+    "first_trn2": "05:57:40",
+    "last_trn1": "23:56",
+    "last_trn2": "23:56:15",
+    "globalid_1": "{BC0E4713-B0D6-418D-81A2-C99EC4824C39}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 66,
+    "code1": "mb14_223",
+    "name": "Голосіївська",
+    "globalid": "{cfb590bc-880d-477e-bb0a-d3d127203737}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:00",
+    "first_trn2": "06:00:15",
+    "last_trn1": "23:39",
+    "last_trn2": "23:39:30",
+    "globalid_1": "{C2E0C65D-E9EE-4667-88C5-EDD72ABB454A}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 22,
+    "code1": "mg04_314",
+    "name": "Золоті Ворота",
+    "globalid": "{6c243faf-8a61-4102-8e1f-4b292a49142a}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:49",
+    "first_trn2": "05:49:00",
+    "last_trn1": "23:41",
+    "last_trn2": "23:41:15",
+    "globalid_1": "{564AAC14-EE89-4710-B50C-12C2268BDF6E}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 59,
+    "code1": "mb07_216",
+    "name": "Поштова площа",
+    "globalid": "{badf8bd0-4d9d-4134-905b-bc6dcca6942f}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:49",
+    "first_trn2": "05:49:50",
+    "last_trn1": "23:52",
+    "last_trn2": "23:52:25",
+    "globalid_1": "{DBFC5E8E-E4EC-4D44-993D-663F8B38A1D4}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 13,
+    "code1": "mb13_222",
+    "name": "Деміївська",
+    "globalid": "{7b6d81a2-6cb6-4b48-842b-5a5201f8e2bc}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:56",
+    "first_trn2": "05:56:00",
+    "last_trn1": "23:54",
+    "last_trn2": "23:54:35",
+    "globalid_1": "{EF8FD281-BB35-4B98-A414-B90AD5ECB938}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 65,
+    "code1": "mb13_222",
+    "name": "Деміївська",
+    "globalid": "{7b6d81a2-6cb6-4b48-842b-5a5201f8e2bc}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:02",
+    "first_trn2": "06:02:00",
+    "last_trn1": "23:41",
+    "last_trn2": "23:41:10",
+    "globalid_1": "{158B785D-F86E-47BD-8165-5E6A4DD76865}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 2,
+    "code1": "mb02_211",
+    "name": "Мінська",
+    "globalid": "{3dda7595-ff10-4eb9-a698-7b2b07c457ae}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:32",
+    "first_trn2": "05:32:20",
+    "last_trn1": "23:32",
+    "last_trn2": "23:32:15",
+    "globalid_1": "{CFBA4641-78A5-47E6-8EC4-E3DDDE2E3C94}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 16,
+    "code1": "mb16_225",
+    "name": "Виставковий центр",
+    "globalid": "{95410970-a9c3-49a9-a872-9df9ab5e0839}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:03",
+    "first_trn2": "06:03:30",
+    "last_trn1": "00:01",
+    "last_trn2": "00:01:45",
+    "globalid_1": "{F15B7E16-348A-4FDB-BE5F-58B6F2B55865}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 62,
+    "code1": "mb10_219",
+    "name": "Олімпійська",
+    "globalid": "{e4ca329c-019b-4042-90c3-c1924ac237c9}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:43",
+    "first_trn2": "05:43:35",
+    "last_trn1": "23:46",
+    "last_trn2": "23:46:40",
+    "globalid_1": "{4B15566D-A002-454E-AFC2-FBA64B2E1B75}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 75,
+    "code1": "mg05_315",
+    "name": "Палац спорту",
+    "globalid": "{bdbd274b-d2c4-4e71-89fb-b5d7766dff8c}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:58",
+    "first_trn2": "05:58:35",
+    "last_trn1": "23:54",
+    "last_trn2": "23:54:15",
+    "globalid_1": "{654BB1D3-C622-4401-AA6B-B127B8A88D33}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 98,
+    "code1": "mr12_121",
+    "name": "Арсенальна",
+    "globalid": "{82d70efd-c26c-493f-aca3-ed6773503118}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:49",
+    "first_trn2": "05:49:10",
+    "last_trn1": "23:43",
+    "last_trn2": "23:43:40",
+    "globalid_1": "{B0382AAE-1B6B-46DA-B58D-30DC76948065}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 73,
+    "code1": "mg03_312",
+    "name": "Лук'янівська",
+    "globalid": "{e59a7deb-ac79-4d53-bbde-f8515f63d91c}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:05",
+    "first_trn2": "06:05:45",
+    "last_trn1": "00:01",
+    "last_trn2": "00:01:00",
+    "globalid_1": "{2D24F28D-3883-4183-AEA5-29C4E7235212}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 103,
+    "code1": "mr17_126",
+    "name": "Чернігівська",
+    "globalid": "{47210b25-ef89-4d93-b7c9-5586a20e91bf}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:36",
+    "first_trn2": "05:36:55",
+    "last_trn1": "23:32",
+    "last_trn2": "23:32:05",
+    "globalid_1": "{94858615-A995-4292-B709-D352753D3B1B}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 44,
+    "code1": "mr10_119",
+    "name": "Театральна",
+    "globalid": "{3bfbcac5-3dc7-4712-a556-2e8f4155d415}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:56",
+    "first_trn2": "05:56:10",
+    "last_trn1": "23:50",
+    "last_trn2": "23:50:10",
+    "globalid_1": "{32507D2F-FF2B-4C9C-97B5-EBFC08912B6C}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 11,
+    "code1": "mb11_220",
+    "name": "Палац «Україна»",
+    "globalid": "{82e72f9c-d253-4709-8b61-2783dd567bb9}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:52",
+    "first_trn2": "05:52:25",
+    "last_trn1": "23:51",
+    "last_trn2": "23:51:15",
+    "globalid_1": "{BFFFFC68-0F6D-4F36-82DE-1A4DA4317FA5}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 99,
+    "code1": "mr13_122",
+    "name": "Дніпро",
+    "globalid": "{d5db8459-5150-4631-8db6-b1e635b77f46}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:47",
+    "first_trn2": "05:47:15",
+    "last_trn1": "23:41",
+    "last_trn2": "23:41:50",
+    "globalid_1": "{B8E94257-AFC1-43C6-B2F9-332C6C51C19D}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 42,
+    "code1": "mr08_117",
+    "name": "Вокзальна",
+    "globalid": "{0157f63d-5969-49ce-a8c6-91cbcbae4166}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:52",
+    "first_trn2": "05:52:10",
+    "last_trn1": "23:46",
+    "last_trn2": "23:46:20",
+    "globalid_1": "{B43FC6DB-0A8C-4195-AA8B-06E9EA0D2DA9}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 88,
+    "code1": "mr02_111",
+    "name": "Житомирська",
+    "globalid": "{c3a1cb27-d237-486e-90a5-8e4353b6af87}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:13",
+    "first_trn2": "06:13:00",
+    "last_trn1": "00:06",
+    "last_trn2": "00:06:10",
+    "globalid_1": "{DE14BFD3-0315-45F6-A3F1-E77BAE554D38}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 82,
+    "code1": "mg12_323",
+    "name": "Позняки",
+    "globalid": "{ceba1322-a7af-4ea7-8d96-1e6d07d16822}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:39",
+    "first_trn2": "05:39:30",
+    "last_trn1": "23:36",
+    "last_trn2": "23:36:00",
+    "globalid_1": "{7454C1DD-1532-4C17-ACAC-BB539D5F1CFF}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 41,
+    "code1": "mr07_116",
+    "name": "Політехнічний інститут",
+    "globalid": "{f6d8fbff-a9f8-4c19-b289-4d4db7ff0000}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:49",
+    "first_trn2": "05:49:00",
+    "last_trn1": "23:43",
+    "last_trn2": "23:43:20",
+    "globalid_1": "{DFC19A16-B577-4D17-B2B0-7617DC3A9003}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 46,
+    "code1": "mr12_121",
+    "name": "Арсенальна",
+    "globalid": "{82d70efd-c26c-493f-aca3-ed6773503118}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:00",
+    "first_trn2": "06:00:50",
+    "last_trn1": "23:54",
+    "last_trn2": "23:54:35",
+    "globalid_1": "{1CFD97D3-0F1F-4881-A3F1-BC5A467F6422}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 40,
+    "code1": "mr06_115",
+    "name": "Шулявська",
+    "globalid": "{2ec76936-19ff-49af-a897-07b830dde005}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:47",
+    "first_trn2": "05:47:00",
+    "last_trn1": "23:41",
+    "last_trn2": "23:41:25",
+    "globalid_1": "{F9F27454-6890-48B0-9E5C-10EF71EFFAD2}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 43,
+    "code1": "mr09_118",
+    "name": "Університет",
+    "globalid": "{9100122b-e375-4656-b1ba-9dbff148e5a7}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:54",
+    "first_trn2": "05:54:10",
+    "last_trn1": "23:48",
+    "last_trn2": "23:48:15",
+    "globalid_1": "{B4336DED-E869-48F4-9B15-B7CEA11A4213}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 53,
+    "code1": "mb01_210",
+    "name": "Героїв Дніпра",
+    "globalid": "{4db72bbe-bf13-4692-be67-159457124c5c}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": null,
+    "first_trn2": null,
+    "last_trn1": null,
+    "last_trn2": null,
+    "globalid_1": "{342CDFB7-D22E-4CFC-BCEC-EC0B4644503E}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 32,
+    "code1": "mg14_325",
+    "name": "Вирлиця",
+    "globalid": "{689d2828-851a-43bb-b5d1-3391850eb43a}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:16",
+    "first_trn2": "06:16:55",
+    "last_trn1": "00:07",
+    "last_trn2": "00:07:55",
+    "globalid_1": "{A868FE2B-34CF-4D98-8284-1F9693798630}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 9,
+    "code1": "mb09_218",
+    "name": "Площа Українських Героїв",
+    "globalid": "{f54ca771-e70f-4bd2-80fd-e454729be7b2}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:48",
+    "first_trn2": "05:48:40",
+    "last_trn1": "23:47",
+    "last_trn2": "23:47:40",
+    "globalid_1": "{5F0B5496-F761-4165-A4C5-C4BCCBA06FA2}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 7,
+    "code1": "mb07_216",
+    "name": "Поштова площа",
+    "globalid": "{badf8bd0-4d9d-4134-905b-bc6dcca6942f}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:44",
+    "first_trn2": "05:44:05",
+    "last_trn1": "23:43",
+    "last_trn2": "23:43:25",
+    "globalid_1": "{881C40A2-7869-4E58-AE2B-46A9A9F580B9}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 100,
+    "code1": "mr14_123",
+    "name": "Гідропарк",
+    "globalid": "{a3dbd9c9-fe09-4894-a54e-94d87133df8c}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:44",
+    "first_trn2": "05:44:30",
+    "last_trn1": "23:39",
+    "last_trn2": "23:39:15",
+    "globalid_1": "{3B02E0B2-3B9D-40EE-97B7-6AD5B51094AF}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 38,
+    "code1": "mr04_113",
+    "name": "Нивки",
+    "globalid": "{ae2b319a-be30-4eb0-afd2-635312e9a264}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:42",
+    "first_trn2": "05:42:05",
+    "last_trn1": "23:36",
+    "last_trn2": "23:36:45",
+    "globalid_1": "{37A4C49C-2ED7-4106-A7D9-EE67F2E20FB8}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 15,
+    "code1": "mb15_224",
+    "name": "Васильківська",
+    "globalid": "{5fd2a74d-7ef6-4d9f-881c-64c5e9f3f377}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:00",
+    "first_trn2": "06:00:15",
+    "last_trn1": "23:58",
+    "last_trn2": "23:58:40",
+    "globalid_1": "{CA12C15E-1454-4C7B-8458-6D90D5F333BC}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 79,
+    "code1": "mg09_319",
+    "name": "Видубичі",
+    "globalid": "{d97f8e9f-d7f7-4b38-80d1-aa67fc0fcc38}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:49",
+    "first_trn2": "05:49:25",
+    "last_trn1": "23:45",
+    "last_trn2": "23:45:30",
+    "globalid_1": "{B0F3177D-93E9-4EBE-BD99-9C47432FF258}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 48,
+    "code1": "mr14_123",
+    "name": "Гідропарк",
+    "globalid": "{a3dbd9c9-fe09-4894-a54e-94d87133df8c}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:05",
+    "first_trn2": "06:05:40",
+    "last_trn1": "23:59",
+    "last_trn2": "23:59:15",
+    "globalid_1": "{33724DD3-7138-4069-95E2-6BCAAF1A8F36}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 26,
+    "code1": "mg08_318",
+    "name": "Звіринецька",
+    "globalid": "{f8940903-aca5-47a8-8938-42268515426d}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:57",
+    "first_trn2": "05:57:45",
+    "last_trn1": "23:49",
+    "last_trn2": "23:49:35",
+    "globalid_1": "{D12D229D-E9C2-4A54-B54C-5C22B9D89564}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 12,
+    "code1": "mb12_221",
+    "name": "Либідська",
+    "globalid": "{9bbe7d05-ac6d-46eb-a9e2-d0a1b743e85d}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:54",
+    "first_trn2": "05:54:10",
+    "last_trn1": "23:52",
+    "last_trn2": "23:52:50",
+    "globalid_1": "{DC899007-929E-4D15-A9FE-14D0683BF2E6}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 85,
+    "code1": "mg15_326",
+    "name": "Бориспільська",
+    "globalid": "{e97f18e5-986f-4c38-88c0-a27688417a33}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:31",
+    "first_trn2": "05:31:00",
+    "last_trn1": "23:27",
+    "last_trn2": "23:27:55",
+    "globalid_1": "{97D74259-7DBA-4074-BE03-AE695408763D}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 72,
+    "code1": "mg02_311",
+    "name": "Дорогожичі",
+    "globalid": "{84ada966-ff1d-4139-b2b6-2f0d759d4bbf}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "06:09",
+    "first_trn2": "06:09:15",
+    "last_trn1": "00:04",
+    "last_trn2": "00:04:20",
+    "globalid_1": "{3610ABD9-5EE7-4F9D-A269-C487B8E6A798}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 95,
+    "code1": "mr09_118",
+    "name": "Університет",
+    "globalid": "{9100122b-e375-4656-b1ba-9dbff148e5a7}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:55",
+    "first_trn2": "05:55:50",
+    "last_trn1": "23:49",
+    "last_trn2": "23:49:55",
+    "globalid_1": "{7BA171A7-8068-47C2-B4A6-7C37D5027AC9}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 78,
+    "code1": "mg08_318",
+    "name": "Звіринецька",
+    "globalid": "{f8940903-aca5-47a8-8938-42268515426d}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:52",
+    "first_trn2": "05:52:15",
+    "last_trn1": "23:48",
+    "last_trn2": "23:48:10",
+    "globalid_1": "{8C6328E9-E59F-46D7-9A05-48E89EFE51FC}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 57,
+    "code1": "mb05_214",
+    "name": "Тараса Шевченка",
+    "globalid": "{efd663ad-266a-45e9-8a46-8632b0fa912e}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:54",
+    "first_trn2": "05:54:25",
+    "last_trn1": "23:56",
+    "last_trn2": "23:56:35",
+    "globalid_1": "{9403131A-A2FC-48E2-9962-D5BC1FB4F47F}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 24,
+    "code1": "mg06_316",
+    "name": "Кловська",
+    "globalid": "{8c1d7924-4208-41dc-8518-168d3289e690}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:53",
+    "first_trn2": "05:53:20",
+    "last_trn1": "23:45",
+    "last_trn2": "23:45:25",
+    "globalid_1": "{631C6C85-5697-4CF1-A888-0480695DE9B2}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 81,
+    "code1": "mg11_322",
+    "name": "Осокорки",
+    "globalid": "{dbc2817a-1957-4f4e-a749-2a1813853d07}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:42",
+    "first_trn2": "05:42:30",
+    "last_trn1": "23:38",
+    "last_trn2": "23:38:50",
+    "globalid_1": "{D4C6142C-BB5D-4D05-8692-27AEFE856E6B}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 61,
+    "code1": "mb09_218",
+    "name": "Площа Українських Героїв",
+    "globalid": "{f54ca771-e70f-4bd2-80fd-e454729be7b2}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:45",
+    "first_trn2": "05:45:35",
+    "last_trn1": "23:48",
+    "last_trn2": "23:48:35",
+    "globalid_1": "{768EBEF6-E012-407B-80DB-E431295066D2}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 19,
+    "code1": "mg01_310",
+    "name": "Сирець",
+    "globalid": "{9233b80a-b40c-467c-b693-766b41fefb51}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:00",
+    "first_trn2": "06:00:00",
+    "last_trn1": "23:30",
+    "last_trn2": "23:30:00",
+    "globalid_1": "{BEFA0E70-4326-4D2B-81BF-CA6D15FE170E}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 77,
+    "code1": "mg07_317",
+    "name": "Печерська",
+    "globalid": "{8ca71d40-5de0-45bf-a101-494d4e93e49f}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:54",
+    "first_trn2": "05:54:10",
+    "last_trn1": "23:50",
+    "last_trn2": "23:50:00",
+    "globalid_1": "{97F509B0-6EB1-412A-854D-E27D1DA55FDD}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 25,
+    "code1": "mg07_317",
+    "name": "Печерська",
+    "globalid": "{8ca71d40-5de0-45bf-a101-494d4e93e49f}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:55",
+    "first_trn2": "05:55:35",
+    "last_trn1": "23:47",
+    "last_trn2": "23:47:35",
+    "globalid_1": "{626435A4-73F1-4857-B85D-C8F19D75DFD9}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 94,
+    "code1": "mr08_117",
+    "name": "Вокзальна",
+    "globalid": "{0157f63d-5969-49ce-a8c6-91cbcbae4166}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:57",
+    "first_trn2": "05:57:50",
+    "last_trn1": "23:51",
+    "last_trn2": "23:51:50",
+    "globalid_1": "{7E7C54BD-8E33-4AE6-AF6E-7ED96B9154D1}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 30,
+    "code1": "mg12_323",
+    "name": "Позняки",
+    "globalid": "{ceba1322-a7af-4ea7-8d96-1e6d07d16822}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:10",
+    "first_trn2": "06:10:30",
+    "last_trn1": "00:01",
+    "last_trn2": "00:01:50",
+    "globalid_1": "{A267CDDF-838C-49C0-B1E0-2A086B6BE811}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 21,
+    "code1": "mg03_312",
+    "name": "Лук'янівська",
+    "globalid": "{e59a7deb-ac79-4d53-bbde-f8515f63d91c}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:43",
+    "first_trn2": "05:43:30",
+    "last_trn1": "23:36",
+    "last_trn2": "23:36:05",
+    "globalid_1": "{EF166962-ED6A-4EF2-9150-2350B99707BF}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 49,
+    "code1": "mr15_124",
+    "name": "Лівобережна",
+    "globalid": "{935a5d71-4476-4bae-ad9e-c20c466aadd9}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:08",
+    "first_trn2": "06:08:30",
+    "last_trn1": "00:01",
+    "last_trn2": "00:01:50",
+    "globalid_1": "{903B8E6C-018B-4E32-8B35-5FE9521C8DA9}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 47,
+    "code1": "mr13_122",
+    "name": "Дніпро",
+    "globalid": "{d5db8459-5150-4631-8db6-b1e635b77f46}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:02",
+    "first_trn2": "06:02:45",
+    "last_trn1": "23:56",
+    "last_trn2": "23:56:25",
+    "globalid_1": "{FAD49902-B7CD-445B-A070-86DB0C76A9FB}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 3,
+    "code1": "mb03_212",
+    "name": "Оболонь",
+    "globalid": "{49343200-4a54-48b4-bdda-6d38da698e7d}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:34",
+    "first_trn2": "05:34:25",
+    "last_trn1": "23:34",
+    "last_trn2": "23:34:15",
+    "globalid_1": "{A2509CF7-D62F-46AE-AE55-B7A8BD04C1FC}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 17,
+    "code1": "mb17_226",
+    "name": "Іподром",
+    "globalid": "{2cd14ab2-b74c-4650-a597-a9c638059d25}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:05",
+    "first_trn2": "06:05:15",
+    "last_trn1": "00:03",
+    "last_trn2": "00:03:20",
+    "globalid_1": "{84808040-D2E6-4C03-9BE4-5F8A67242256}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 37,
+    "code1": "mr03_112",
+    "name": "Святошин",
+    "globalid": "{0ea9d453-acaf-4fcf-acf5-26bbab1e7bbd}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:40",
+    "first_trn2": "05:40:15",
+    "last_trn1": "23:35",
+    "last_trn2": "23:35:00",
+    "globalid_1": "{9974E5B7-619D-4858-B06F-672139276670}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 28,
+    "code1": "mg10_321",
+    "name": "Славутич",
+    "globalid": "{bd37e469-380b-4853-a0e7-7e6c018f12c3}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:05",
+    "first_trn2": "06:05:25",
+    "last_trn1": "23:57",
+    "last_trn2": "23:57:00",
+    "globalid_1": "{1FC21E0C-B2E7-4B9A-BFDF-D2108041C965}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 20,
+    "code1": "mg02_311",
+    "name": "Дорогожичі",
+    "globalid": "{84ada966-ff1d-4139-b2b6-2f0d759d4bbf}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:39",
+    "first_trn2": "05:39:45",
+    "last_trn1": "23:32",
+    "last_trn2": "23:32:30",
+    "globalid_1": "{BFFED8D1-63F8-4865-962B-FBD0EEB2EC30}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 33,
+    "code1": "mg15_326",
+    "name": "Бориспільська",
+    "globalid": "{e97f18e5-986f-4c38-88c0-a27688417a33}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Прямий",
+    "first_trn1": "06:20",
+    "first_trn2": "06:20:15",
+    "last_trn1": "00:11",
+    "last_trn2": "00:11:05",
+    "globalid_1": "{5DB5F39E-95AB-4788-ACDA-3103CDBF55A0}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 1,
+    "code1": "mb01_210",
+    "name": "Героїв Дніпра",
+    "globalid": "{4db72bbe-bf13-4692-be67-159457124c5c}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:30",
+    "first_trn2": "05:30:00",
+    "last_trn1": "23:30",
+    "last_trn2": "23:30:00",
+    "globalid_1": "{AA17B44F-4BB6-4D1D-A14B-6C330DB8978B}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 76,
+    "code1": "mg06_316",
+    "name": "Кловська",
+    "globalid": "{8c1d7924-4208-41dc-8518-168d3289e690}",
+    "line": "Сирецько-Печерська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:56",
+    "first_trn2": "05:56:20",
+    "last_trn1": "23:52",
+    "last_trn2": "23:52:05",
+    "globalid_1": "{393D49BD-4B6C-43EF-8C5E-7192D846F682}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 104,
+    "code1": "mr18_127",
+    "name": "Лісова",
+    "globalid": "{48c6ff70-a456-4f16-8bb3-32ed54438970}",
+    "line": "Святошинсько-Броварська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:34",
+    "first_trn2": "05:34:45",
+    "last_trn1": "23:30",
+    "last_trn2": "23:30:00",
+    "globalid_1": "{D796382B-D126-4AC5-ACF7-C5F53A6B3ADE}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 5,
+    "code1": "mb05_214",
+    "name": "Тараса Шевченка",
+    "globalid": "{efd663ad-266a-45e9-8a46-8632b0fa912e}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": "05:40",
+    "first_trn2": "05:40:15",
+    "last_trn1": "23:39",
+    "last_trn2": "23:39:45",
+    "globalid_1": "{3FCBCC7C-BE68-477D-B292-5E783EAD71FB}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 18,
+    "code1": "mb18_227",
+    "name": "Теремки",
+    "globalid": "{f0005dd0-8e02-4523-a495-d29e7e56ae8e}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Прямий",
+    "first_trn1": null,
+    "first_trn2": null,
+    "last_trn1": null,
+    "last_trn2": null,
+    "globalid_1": "{1A1D4D3D-FE86-4461-9453-6067C70C3D88}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 64,
+    "code1": "mb12_221",
+    "name": "Либідська",
+    "globalid": "{9bbe7d05-ac6d-46eb-a9e2-d0a1b743e85d}",
+    "line": "Оболонсько-Теремківська",
+    "napryamok": "Зворотній",
+    "first_trn1": "05:57",
+    "first_trn2": "05:57:00",
+    "last_trn1": "23:43",
+    "last_trn2": "23:43:15",
+    "globalid_1": "{048528EF-CE2C-4744-A263-949310694BAE}"
+   }
+  }
+ ]
+}

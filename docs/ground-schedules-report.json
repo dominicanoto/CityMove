@@ -1,0 +1,47 @@
+{
+  "routes": {
+    "bus": {
+      "routes": 72,
+      "stopEntries": 3223,
+      "withTimes": 789,
+      "withoutTimes": 2434
+    },
+    "tram": {
+      "routes": 12,
+      "stopEntries": 1144,
+      "withTimes": 246,
+      "withoutTimes": 898
+    },
+    "trolleybus": {
+      "routes": 29,
+      "stopEntries": 2284,
+      "withTimes": 919,
+      "withoutTimes": 1365
+    }
+  },
+  "unmatched": [
+    "bus:38",
+    "bus:40",
+    "bus:43",
+    "bus:61",
+    "bus:75",
+    "bus:121",
+    "bus:209",
+    "bus:220",
+    "bus:237",
+    "bus:250",
+    "bus:258",
+    "bus:270",
+    "bus:277",
+    "bus:259Е",
+    "tram:16А",
+    "bus:43Е",
+    "bus:121Е",
+    "bus:258Е",
+    "bus:38Е",
+    "bus:250Е"
+  ],
+  "notes": [
+    "Час відправлення показано лише за наявності у джерелі. Порожні значення не є прогнозами."
+  ]
+}

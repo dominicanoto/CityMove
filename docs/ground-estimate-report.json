@@ -1,0 +1,17 @@
+{
+  "bus": {
+    "published": 790,
+    "estimated": 1588,
+    "missing": 722
+  },
+  "tram": {
+    "published": 252,
+    "estimated": 468,
+    "missing": 469
+  },
+  "trolleybus": {
+    "published": 937,
+    "estimated": 935,
+    "missing": 375
+  }
+}

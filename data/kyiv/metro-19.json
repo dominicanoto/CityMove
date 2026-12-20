@@ -1,0 +1,703 @@
+{
+ "objectIdFieldName": "objectid",
+ "globalIdFieldName": "globalid",
+ "fields": [
+  {
+   "name": "objectid",
+   "alias": "OBJECTID",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "name": "line",
+   "alias": "Лінія",
+   "type": "esriFieldTypeString",
+   "length": 254
+  },
+  {
+   "name": "timeperiod",
+   "alias": "Період (год:хв)",
+   "type": "esriFieldTypeString",
+   "length": 50
+  },
+  {
+   "name": "st_weekday",
+   "alias": "Робочі дні (прямий, хв:сек)",
+   "type": "esriFieldTypeString",
+   "length": 50
+  },
+  {
+   "name": "rv_weekday",
+   "alias": "Робочі дні (зворотній, хв:сек)",
+   "type": "esriFieldTypeString",
+   "length": 50
+  },
+  {
+   "name": "st_holiday",
+   "alias": "Вихідні дні (прямий, хв:сек)",
+   "type": "esriFieldTypeString",
+   "length": 50
+  },
+  {
+   "name": "rv_holiday",
+   "alias": "Вихідні дні (зворотній, хв:сек)",
+   "type": "esriFieldTypeString",
+   "length": 50
+  },
+  {
+   "name": "globalid",
+   "alias": "globalid",
+   "type": "esriFieldTypeGlobalID",
+   "length": 38
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "objectid": 42,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "11:00-12:00",
+    "st_weekday": "4:30-6:30",
+    "rv_weekday": "4:30-6:00",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{7F776752-4136-41A2-950B-6EED7B917753}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 54,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "23:00-24:00",
+    "st_weekday": "10:00-11:00",
+    "rv_weekday": "10:00-10:15 ",
+    "st_holiday": "10:00-11:00",
+    "rv_holiday": "10:00-10:15",
+    "globalid": "{C8015F43-598D-496B-9AE1-5C9C69F5C5B8}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 29,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "16:00-17:00",
+    "st_weekday": "4:00-3:30",
+    "rv_weekday": "3:45-3:30",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{5146376B-1487-4D3F-9890-71908901C08E}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 4,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "09:00-10:00",
+    "st_weekday": "3:15-4:00",
+    "rv_weekday": "3:15-5:00",
+    "st_holiday": "7:00-7:30",
+    "rv_holiday": "7:30-6:00",
+    "globalid": "{1D6E4375-30E0-4A1C-92E4-F2D6BBD753AC}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 34,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "21:00-22:00",
+    "st_weekday": "6:00-7:45",
+    "rv_weekday": "6:00-7:45",
+    "st_holiday": "6:30-7:30",
+    "rv_holiday": "7:30-8:00",
+    "globalid": "{2FD1B0EE-9145-4322-AFE8-70135622B0BF}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 51,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "20:00-21:00",
+    "st_weekday": "6:00-7:30",
+    "rv_weekday": "5:00-6:30",
+    "st_holiday": "6:30-7:30",
+    "rv_holiday": "6:30-7:00",
+    "globalid": "{0FE00D23-561D-4505-9D89-44346D3AB247}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 41,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "10:00-11:00",
+    "st_weekday": "4:00-5:00",
+    "rv_weekday": "3:30-4:30",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{F5421D02-C1C7-4B3B-B563-4187FAEAE508}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 46,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "15:00-16:00",
+    "st_weekday": "5:00-4:30",
+    "rv_weekday": "6:00-5:00",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{20B9F6DE-E915-4C6A-9FEE-F0E1C72BC781}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 40,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "09:00-10:00",
+    "st_weekday": "3:00-4:30",
+    "rv_weekday": "3:00-4:00",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{F7210E1B-4407-4530-B9C5-70CC79C16289}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 52,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "21:00-22:00",
+    "st_weekday": "6:30-10:00",
+    "rv_weekday": "6:30-7:30",
+    "st_holiday": "7:30-10:15",
+    "rv_holiday": "7:00-10:00",
+    "globalid": "{E090B302-9447-42CB-9CBD-6C7A95A24BD6}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 43,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "12:00-13:00",
+    "st_weekday": "6:00-6:30",
+    "rv_weekday": "5:00-6:30",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{57434BB1-2256-49A9-98E0-FCED4E0DB674}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 53,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "22:00-23:00",
+    "st_weekday": "7:30-10:15",
+    "rv_weekday": "7:30-10:00",
+    "st_holiday": "10:15-10:00",
+    "rv_holiday": "10:00-10:15",
+    "globalid": "{EC59F1F1-C9FA-4385-8915-42822826FD82}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 32,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "19:00-20:00",
+    "st_weekday": "3:15-5:00",
+    "rv_weekday": "3:30-6:00",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{DF950E2F-B2E3-470D-80D3-470E3951BD87}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 10,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "15:00-16:00",
+    "st_weekday": "5:30-6:00",
+    "rv_weekday": "6:00-5:00",
+    "st_holiday": "6:00-5:30",
+    "rv_holiday": "6:00-5:30",
+    "globalid": "{7DD76448-058B-4C07-ADA4-053ABBBC521D}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 9,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "14:00-15:00",
+    "st_weekday": "6:00-5:30",
+    "rv_weekday": "5:30-6:00",
+    "st_holiday": "6:00-5:30",
+    "rv_holiday": "6:00-5:30",
+    "globalid": "{687AF2E2-4BC1-4E13-B847-5C046B61A2B6}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 7,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "12:00-13:00",
+    "st_weekday": "6:00-5:30",
+    "rv_weekday": "6:00-5:30",
+    "st_holiday": "5:30-6:00",
+    "rv_holiday": "6:00-5:30",
+    "globalid": "{22A2D39E-E4AF-422F-90C4-5C91F862E521}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 35,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "22:00-23:00",
+    "st_weekday": "6:30-9:00",
+    "rv_weekday": "7:30-9:30",
+    "st_holiday": "7:30-8:00",
+    "rv_holiday": "7:30-8:00",
+    "globalid": "{3BDF0D55-C9CF-440F-8DC9-5AF6A3CA5B36}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 45,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "14:00-15:00",
+    "st_weekday": "6:30-5:00",
+    "rv_weekday": "6:30-6:00",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{A4BBE779-7492-459E-AD4C-F654CD541609}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 38,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "07:00-08:00",
+    "st_weekday": "6:00-3:30",
+    "rv_weekday": "6:30-3:30",
+    "st_holiday": "7:00-6:00",
+    "rv_holiday": "7:30-6:30",
+    "globalid": "{9F57E9A9-76D1-4C86-82BD-168C9DF560E1}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 15,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "20:00-21:00",
+    "st_weekday": "5:00-7:00",
+    "rv_weekday": "6:00-7:00",
+    "st_holiday": "6:00-7:30",
+    "rv_holiday": "6:00-8:00",
+    "globalid": "{E07CF655-F646-410D-962F-9D22DA933165}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 6,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "11:00-12:00",
+    "st_weekday": "5:00-6:00",
+    "rv_weekday": "5:30-6:00",
+    "st_holiday": "7:30-5:30",
+    "rv_holiday": "6:00-5:30",
+    "globalid": "{55DCE2ED-AE44-49D0-AC93-991B76A21253}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 48,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "17:00-18:00",
+    "st_weekday": "4:00-3:30",
+    "rv_weekday": "4:30-4:00",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{330D87AA-40B6-4726-8C76-3621D884639E}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 26,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "13:00-14:00",
+    "st_weekday": "6:00-6:30",
+    "rv_weekday": "6:30-6:00",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{B6990F19-B428-4ACA-B2C8-BCA3756C8A41}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 12,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "17:00-18:00",
+    "st_weekday": "5:00-3:45",
+    "rv_weekday": "4:30-3:30",
+    "st_holiday": "5:30-6:00",
+    "rv_holiday": "6:00-5:30",
+    "globalid": "{AD74482C-B152-4675-A151-3981308F8454}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 39,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "08:00-09:00",
+    "st_weekday": "3:30-3:00",
+    "rv_weekday": "4:00-3:30",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{56EC8064-2559-4022-812B-B7D37BB667F9}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 24,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "11:00-12:00",
+    "st_weekday": "4:00-6:30",
+    "rv_weekday": "6:00-6:30",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{3597E5A6-79CB-463B-805F-1BA72C2F28EF}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 19,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "06:00-07:00",
+    "st_weekday": "8:00-4:30",
+    "rv_weekday": "9:15-4:00",
+    "st_holiday": "9:00-7:30",
+    "rv_holiday": "10:00-6:00",
+    "globalid": "{3EF294D7-6785-4850-9893-3A3941EA1654}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 36,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "23:00-24:00",
+    "st_weekday": "7:30-10:00",
+    "rv_weekday": "7:30-12:00",
+    "st_holiday": "7:30-9:00",
+    "rv_holiday": "8:00-12:00",
+    "globalid": "{222410D4-35AD-4612-BAE6-E9367B81368A}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 25,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "12:00-13:00",
+    "st_weekday": "6:00-6:30",
+    "rv_weekday": "6:30-6:00",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{4A91FA0F-26F4-4996-A738-D1637683F6D1}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 31,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "18:00-19:00",
+    "st_weekday": "3:30-3:15",
+    "rv_weekday": "3:15-3:30",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{AB2E46FF-CEFD-4BCA-BB99-B16C4C5E443C}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 30,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "17:00-18:00",
+    "st_weekday": "3:45-3:15",
+    "rv_weekday": "3:30-3:15",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{62B3DBA8-CF4B-447A-8AB0-CB50A9913F32}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 50,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "19:00-20:00",
+    "st_weekday": "4:00-6:30",
+    "rv_weekday": "3:30-6:00",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{F19C8EFD-C841-4AF0-B485-AD043425E437}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 21,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "08:00-09:00",
+    "st_weekday": "4:00-3:00",
+    "rv_weekday": "3:30-3:00",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{083962ED-CE4C-4643-93EF-DA341BD3DC56}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 49,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "18:00-19:00",
+    "st_weekday": "3:30-5:00",
+    "rv_weekday": "4:00-3:30",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{7229681D-13AE-4941-88DC-F0CCB4054FF3}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 47,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "16:00-17:00",
+    "st_weekday": "4:30-4:00",
+    "rv_weekday": "5:00-4:00",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{70EFD1A4-4937-4AA7-AC79-E950BBEE1F33}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 14,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "19:00-20:00",
+    "st_weekday": "3:30-5:30",
+    "rv_weekday": "4:00-6:00",
+    "st_holiday": "6:00-7:00",
+    "rv_holiday": "5:30-7:30",
+    "globalid": "{D8A49DF5-347A-41C5-9926-52B968E31E03}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 3,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "08:00-09:00",
+    "st_weekday": "4:00-3:15",
+    "rv_weekday": "3:15-3:30",
+    "st_holiday": "7:30-7:00",
+    "rv_holiday": "7:00-7:30",
+    "globalid": "{BACA304A-96DB-4285-8AF1-C659A571E5E9}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 17,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "22:00-23:00",
+    "st_weekday": "7:00-9:00",
+    "rv_weekday": "7:30-10:00",
+    "st_holiday": "7:30-9:00",
+    "rv_holiday": "7:30-10:30",
+    "globalid": "{6546FCB9-984E-4FCE-AB03-A6DE3A7AA883}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 37,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "06:00-07:00",
+    "st_weekday": "8:30-5:00",
+    "rv_weekday": "7:30-6:30",
+    "st_holiday": "7:00-6:30",
+    "rv_holiday": "7:30-7:15",
+    "globalid": "{FD52E1EC-3045-401D-B7F2-CDEAC7C8ABCD}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 28,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "15:00-16:00",
+    "st_weekday": "5:45-3:45",
+    "rv_weekday": "4:30-3:30",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{3F2CE722-FC7B-4D1C-8F41-84969CE7D040}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 22,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "09:00-10:00",
+    "st_weekday": "3:00-4:00",
+    "rv_weekday": "3:00-4:00",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{13A354BB-558D-4025-8CA9-FDA48DC691F5}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 20,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "07:00-08:00",
+    "st_weekday": "6:00-3:00",
+    "rv_weekday": "4:30-3:00",
+    "st_holiday": "7:30-6:00",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{F1EA92D9-6D45-496A-875D-7F8151E4B67F}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 33,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "20:00-21:00",
+    "st_weekday": "4:45-6:00",
+    "rv_weekday": "5:00-6:30",
+    "st_holiday": "6:00-7:00",
+    "rv_holiday": "6:00-7:30",
+    "globalid": "{2637AA75-70F1-4F6A-8044-FEC21EB10C7A}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 13,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "18:00-19:00",
+    "st_weekday": "4:00-3:30",
+    "rv_weekday": "3:30-5:00",
+    "st_holiday": "5:30-6:00",
+    "rv_holiday": "5:30-6:00",
+    "globalid": "{AF504306-5342-43C9-BC69-938E9DADDC4B}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 1,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "06:00-07:00",
+    "st_weekday": "7:30-5:30",
+    "rv_weekday": "8:45-4:00",
+    "st_holiday": "9:15-6:30",
+    "rv_holiday": "11:00 -7:30",
+    "globalid": "{BE86C862-C49A-4829-B2CE-C06EA50AD717}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 5,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "10:00-11:00",
+    "st_weekday": "3:30-5:30",
+    "rv_weekday": "4:45-6:00",
+    "st_holiday": "7:30-7:00",
+    "rv_holiday": "7:30-5:30",
+    "globalid": "{50DF4A0F-CC5E-4C59-8BE8-F5B05130C939}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 18,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "23:00-24:00",
+    "st_weekday": "7:30-10:00",
+    "rv_weekday": "7:30-11:00",
+    "st_holiday": "9:00-9:30",
+    "rv_holiday": "9:30-10:30",
+    "globalid": "{78D6F046-0DA9-49C4-A015-5846A4B4C549}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 2,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "07:00-08:00",
+    "st_weekday": "6:00-3:30",
+    "rv_weekday": "4:30-3:15",
+    "st_holiday": "7:30-7:00",
+    "rv_holiday": "7:30-7:00",
+    "globalid": "{ED2F3ECB-D2EB-4F0E-83F0-71FDBB34B590}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 16,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "21:00-22:00",
+    "st_weekday": "6:00-7:30",
+    "rv_weekday": "6:00-7:30",
+    "st_holiday": "7:00-8:00",
+    "rv_holiday": "7:00-9:00",
+    "globalid": "{5524E278-3551-4088-B4ED-58353DD2F93F}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 27,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "14:00-15:00",
+    "st_weekday": "6:30-5:00",
+    "rv_weekday": "6:30-3:45",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:00-6:30",
+    "globalid": "{398929A0-7DD6-478E-824E-A413381AE8EE}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 23,
+    "line": "Святошинсько-Броварська",
+    "timeperiod": "10:00-11:00",
+    "st_weekday": "3:30-4:30",
+    "rv_weekday": "4:00-6:30",
+    "st_holiday": "6:00-6:30",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{46BF58C6-51A2-4340-9966-4188C41346AC}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 44,
+    "line": "Оболонсько-Теремківська",
+    "timeperiod": "13:00-14:00",
+    "st_weekday": "6:00-6:30",
+    "rv_weekday": "6:30-6:00",
+    "st_holiday": "6:30-6:00",
+    "rv_holiday": "6:30-6:00",
+    "globalid": "{50E401B5-51F5-4C50-8BF4-C6067ED0D2B2}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 11,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "16:00-17:00",
+    "st_weekday": "6:00-4:30",
+    "rv_weekday": "5:00-4:30",
+    "st_holiday": "6:00-5:30",
+    "rv_holiday": "5:30-6:00",
+    "globalid": "{C33CB47F-2B3E-425A-A197-465E5E53AF94}"
+   }
+  },
+  {
+   "attributes": {
+    "objectid": 8,
+    "line": "Сирецько-Печерська",
+    "timeperiod": "13:00-14:00",
+    "st_weekday": "5:30-6:00",
+    "rv_weekday": "6:00-5:30",
+    "st_holiday": "6:00-5:30",
+    "rv_holiday": "5:30-6:00",
+    "globalid": "{287DE64C-D071-438F-B5F2-E06D958F0A89}"
+   }
+  }
+ ]
+}

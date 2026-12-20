@@ -1,0 +1,366 @@
+{
+  "source": "https://www.metro.kharkiv.ua/hkrafiky-krukhu-poizdiv/",
+  "collectedAtUtc": "2026-12-19T11:53:39.9899226Z",
+  "pages": [
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABkholodna-hokra%C2%BB.html",
+      "file": "weekday/stantsiia-kholodna-hokrahtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABvokzalna%C2%BB.html",
+      "file": "weekday/stantsiia-vokzalnahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABtsentkralnyi-krynok%C2%BB.html",
+      "file": "weekday/stantsiia-tsentkralnyi-krynokhtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABlevada%C2%BB.html",
+      "file": "weekday/stantsiia-levadahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABmaidan-konstytutsii%C2%BB.html",
+      "file": "weekday/stantsiia-maidan-konstytutsiihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABspokrtyvna%C2%BB.html",
+      "file": "weekday/stantsiia-spokrtyvnahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABzavodska%C2%BB.html",
+      "file": "weekday/stantsiia-zavodskahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABpalats-spokrtu%C2%BB.html",
+      "file": "weekday/stantsiia-palats-spokrtuhtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABakrmiiska%C2%BB.html",
+      "file": "weekday/stantsiia-akrmiiskahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABtukrboatom%C2%BB.html",
+      "file": "weekday/stantsiia-tukrboatomhtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABim.-o.s.-maselskoho%C2%BB.html",
+      "file": "weekday/stantsiia-im-os-maselskohohtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABtkraktokrnyi-zavod%C2%BB.html",
+      "file": "weekday/stantsiia-tkraktokrnyi-zavodhtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABindustkrialna%C2%BB.html",
+      "file": "weekday/stantsiia-industkrialnahtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABistokrychnyi-muzei%C2%BB.html",
+      "file": "weekday/stantsiia-istokrychnyi-muzeihtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABunivekrsytet%C2%BB.html",
+      "file": "weekday/stantsiia-univekrsytethtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%AByakroslava-mudkroho%C2%BB.html",
+      "file": "weekday/stantsiia-yakroslava-mudkrohohtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABkyivska%C2%BB.html",
+      "file": "weekday/stantsiia-kyivskahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABakademika-bakrabashova%C2%BB.html",
+      "file": "weekday/stantsiia-akademika-bakrabashovahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABakademika-pavlova%C2%BB.html",
+      "file": "weekday/stantsiia-akademika-pavlovahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABstudentska%C2%BB.html",
+      "file": "weekday/stantsiia-studentskahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABsaltivska%C2%BB.html",
+      "file": "weekday/stantsiia-saltivskahtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABpekremoha%C2%BB.html",
+      "file": "weekday/stantsiia-pekremohahtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABoleksiivska%C2%BB.html",
+      "file": "weekday/stantsiia-oleksiivskahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%AB23-sekrpnia%C2%BB.html",
+      "file": "weekday/stantsiia-23-sekrpniahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABbotanichnyi-sad%C2%BB.html",
+      "file": "weekday/stantsiia-botanichnyi-sadhtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABnaukova%C2%BB.html",
+      "file": "weekday/stantsiia-naukovahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABdekrzhpkrom%C2%BB.html",
+      "file": "weekday/stantsiia-dekrzhpkromhtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABmetkrobudivnykiv%C2%BB.html",
+      "file": "weekday/stantsiia-metkrobudivnykivhtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABakrkhitektokra-beketova%C2%BB.html",
+      "file": "weekday/stantsiia-akrkhitektokra-beketovahtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABzakhysnykiv-ukkrainy%C2%BB.html",
+      "file": "weekday/stantsiia-zakhysnykiv-ukkrainyhtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABkholodna-hokra%C2%BB-vykhidni-dni.html",
+      "file": "weekend/stantsiia-kholodna-hokra-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABvokzalna%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-vokzalna-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABtsentkralnyi-krynok%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-tsentkralnyi-krynok-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABmaidan-konstytutsii%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-maidan-konstytutsii-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABlevada%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-levada-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABspokrtyvna%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-spokrtyvna-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABzavodska%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-zavodska-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABtukrboatom%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-tukrboatom-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABpalats-spokrtu%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-palats-spokrtu-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABakrmiiska%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-akrmiiska-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABim.-o.s.-maselskoho%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-im-os-maselskoho-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABtkraktokrnyi-zavod%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-tkraktokrnyi-zavod-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABindustkrialna%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-industkrialna-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABistokrychnyi-muzei%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-istokrychnyi-muzei-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABunivekrsytet%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-univekrsytet-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%AByakroslava-mudkroho%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-yakroslava-mudkroho-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABkyivska%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-kyivska-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABakademika-bakrabashova%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-akademika-bakrabashova-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABakademika-pavlova%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-akademika-pavlova-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABstudentska%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-studentska-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABsaltivska%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-saltivska-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABpekremoha%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-pekremoha-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABoleksiivska%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-oleksiivska-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%AB23-sekrpnia%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-23-sekrpnia-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABbotanichnyi-sad%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-botanichnyi-sad-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABnaukova%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-naukova-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABdekrzhpkrom%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-dekrzhpkrom-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABakrkhitektokra-beketova%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-akrkhitektokra-beketova-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABmetkrobudivnykiv%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-metkrobudivnykiv-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 1
+    },
+    {
+      "url": "https://www.metro.kharkiv.ua/stantsiia-%C2%ABzakhysnykiv-ukkrainy%C2%BB-(vykhidni-dni).html",
+      "file": "weekend/stantsiia-zakhysnykiv-ukkrainy-vykhidni-dnihtml.json",
+      "status": "saved",
+      "directions": 2
+    }
+  ]
+}

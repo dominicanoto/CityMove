@@ -1,0 +1,13 @@
+services:
+  database:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: citymove
+      POSTGRES_USER: citymove
+      POSTGRES_PASSWORD: citymove
+    ports:
+      - "5432:5432"
+    volumes:
+      - citymove-data:/var/lib/postgresql/data
+volumes:
+  citymove-data:

@@ -1,0 +1,980 @@
+{
+  "source": "https://transportkh.com/",
+  "collectedAtUtc": "2026-12-19T11:50:58.1963474Z",
+  "note": "Independent source; routeData preserved as published. Dates and annotations are in each schedule.",
+  "pages": [
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Akademika_Pavlova/",
+      "file": "metro/metro_Akademika_Pavlova.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_23_ho_Serpnya/",
+      "file": "metro/metro_23_ho_Serpnya.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Arkhitektora_Beketova/",
+      "file": "metro/metro_Arkhitektora_Beketova.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Akademika_Barabashova/",
+      "file": "metro/metro_Akademika_Barabashova.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Armiyska/",
+      "file": "metro/metro_Armiyska.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Botanichnyy_sad/",
+      "file": "metro/metro_Botanichnyy_sad.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Derzhprom/",
+      "file": "metro/metro_Derzhprom.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Imeni_OS_Maselskoho/",
+      "file": "metro/metro_Imeni_OS_Maselskoho.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Industrialna/",
+      "file": "metro/metro_Industrialna.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Istorychnyy_muzey/",
+      "file": "metro/metro_Istorychnyy_muzey.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Kholodna_hora/",
+      "file": "metro/metro_Kholodna_hora.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Kyyivska/",
+      "file": "metro/metro_Kyyivska.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Levada/",
+      "file": "metro/metro_Levada.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Maydan_Konstytutsiyi/",
+      "file": "metro/metro_Maydan_Konstytutsiyi.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Metrobudivnykiv/",
+      "file": "metro/metro_Metrobudivnykiv.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Naukova/",
+      "file": "metro/metro_Naukova.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Oleksiyivska/",
+      "file": "metro/metro_Oleksiyivska.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Palats_Sportu/",
+      "file": "metro/metro_Palats_Sportu.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Peremoha/",
+      "file": "metro/metro_Peremoha.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Saltivska/",
+      "file": "metro/metro_Saltivska.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Sportyvna/",
+      "file": "metro/metro_Sportyvna.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Studentska/",
+      "file": "metro/metro_Studentska.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Traktornyy_zavod/",
+      "file": "metro/metro_Traktornyy_zavod.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Tsentralnyy_rynok/",
+      "file": "metro/metro_Tsentralnyy_rynok.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Turboatom/",
+      "file": "metro/metro_Turboatom.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Universytet/",
+      "file": "metro/metro_Universytet.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Vokzalna/",
+      "file": "metro/metro_Vokzalna.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Yaroslava_Mudroho/",
+      "file": "metro/metro_Yaroslava_Mudroho.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Zakhysnykiv_Ukrayiny/",
+      "file": "metro/metro_Zakhysnykiv_Ukrayiny.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "metro",
+      "url": "https://transportkh.com/routes/all/metro_Zavodska/",
+      "file": "metro/metro_Zavodska.json",
+      "status": "saved",
+      "scheduleGroups": 4
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_1_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_1_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_102_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_102_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_1_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_1_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_109_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_109_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_107_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_107_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 3
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_11_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_11_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_110_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_110_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_12_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_12_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_121%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_121е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_123_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_123_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_12_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_12_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_128_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_128_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_140_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_140_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_13_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_13_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_18_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_18_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_16_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_16_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_16%D0%90_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_16А_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_19_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_19_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_20_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_20_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_20_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_20_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_2_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_2_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_206_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_206_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_204_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_204_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_20_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_20_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_208_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_208_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_209e_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_209e_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_21_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_21_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_22_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_22_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_222_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_222_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_220%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_220е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_228_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_228_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_224_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_224_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_23_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_23_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_237%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_237е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_241_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_241_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_24_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_24_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_243_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_243_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_249_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_249_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_250%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_250е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_25_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_25_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_252_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_252_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_258%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_258е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_259%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_259е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_260_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_260_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_268_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_268_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_27_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_27_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_270%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_270е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_27_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_27_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_273_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_273_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_272_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_272_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_275_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_275_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_277%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_277е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_280_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_280_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_29_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_29_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_3_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_3_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_3_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_3_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_30_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_30_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_31_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_31_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_31_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_31_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_32_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_32_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_33_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_33_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_38%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_38е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_35_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_35_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_34_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_34_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_40%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_40е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_41_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_41_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_40_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_40_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_43%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_43е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_45_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_45_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_47_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_47_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_46_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_46_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_48_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_48_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_49_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_49_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_5_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_5_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_53_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_53_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_51_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_51_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_52_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_52_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_54_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_54_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_55_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_55_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_57_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_57_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_56_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_56_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_58_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_58_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_57_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_57_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_59_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_59_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_58_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_58_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_59_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_59_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_6_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_6_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_60_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_60_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_6_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_6_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_61%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_61е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_62_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_62_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 3
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_64_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_64_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_63_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_63_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_67_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_67_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_7_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_7_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_68_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_68_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 3
+    },
+    {
+      "kind": "trolleybus",
+      "url": "https://transportkh.com/routes/all/route_7_%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81/",
+      "file": "trolleybus/route_7_тролейбус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_70_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_70_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_72_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_72_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_75%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_75е_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_77_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_77_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_8_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81",
+      "file": "bus/route_8_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "tram",
+      "url": "https://transportkh.com/routes/all/route_8_%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/",
+      "file": "tram/route_8_трамвай.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_82_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_82_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_81_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_81_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_92_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_92_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_83_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_83_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_96_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_96_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 2
+    },
+    {
+      "kind": "bus",
+      "url": "https://transportkh.com/routes/all/route_99_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81/",
+      "file": "bus/route_99_автобус.json",
+      "status": "saved",
+      "scheduleGroups": 1
+    }
+  ]
+}
